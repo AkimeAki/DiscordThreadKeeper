@@ -13,7 +13,7 @@ describe("helpCommand", () => {
 			embeds: [
 				expect.objectContaining({
 					description: expect.stringContaining(
-						"- `/keep` このスレッドが自動でアーカイブされないようにします\n- `/cancel` このスレッドの見守りをやめます\n- `/list` 見守り中のスレッドを一覧で表示します"
+						"- `/keep` このスレッドをチャンネル一覧に表示し続けます\n- `/cancel` このスレッドを表示し続けるのをやめます\n- `/list` 表示し続けているスレッドの一覧を見ます"
 					),
 					author: expect.objectContaining({ name: "ThreadKeeperの使い方" })
 				})

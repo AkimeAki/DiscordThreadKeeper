@@ -1,34 +1,33 @@
 import { Locale } from "discord.js";
 
 const ja = {
-	registerDescription: "このスレッドが自動でアーカイブされないようにします",
-	cancelDescription: "このスレッドの見守りをやめます",
-	listDescription: "見守り中のスレッドを一覧で表示します",
+	registerDescription: "このスレッドをチャンネル一覧に表示し続けます",
+	cancelDescription: "このスレッドを表示し続けるのをやめます",
+	listDescription: "表示し続けているスレッドの一覧を見ます",
 	helpDescription: "ThreadKeeperの使い方を表示します",
 
 	helpTitle: "ThreadKeeperの使い方",
-	helpUsage: "残しておきたいスレッドの中で `/keep` を実行すると、そのスレッドは自動でアーカイブされなくなります。",
+	helpUsage: "残しておきたいスレッドの中で `/keep` を実行すると、そのスレッドはチャンネル一覧に表示され続けます。",
 	helpNote:
-		"コマンドを使うことができるのは、「スレッドの管理」権限を持つメンバーです。詳しくは https://shikiiro.net/thread-keeper をご覧ください。",
+		"コマンドを使うことができるのは「スレッドの管理」権限を持つメンバーです。詳しくは https://shikiiro.net/thread-keeper をご覧ください。",
 
 	notThreadTitle: "スレッドの中で実行してください",
 	notThreadDescription: "このコマンドはスレッドでのみ使うことができます。",
 
-	limitTitle: "これ以上スレッドを見守ることができません",
+	limitTitle: "表示し続けるスレッドをこれ以上増やせません",
 	limitDescription: (max: number) =>
-		`1つのサーバーで見守ることができるスレッドは${max}件までです。不要な見守りを \`/cancel\` でやめてから、もう一度お試しください。`,
-	registeredTitle: (name: string) => `「${name}」の見守りを始めました`,
-	registeredDescription:
-		"このスレッドは自動でアーカイブされなくなります。見守りをやめるときは `/cancel` を実行してください。",
-	alreadyKeepingTitle: "このスレッドはすでに見守っています",
+		`1つのサーバーで表示し続けることができるスレッドは${max}件までです。不要なスレッドで \`/cancel\` を実行してから、もう一度お試しください。`,
+	registeredTitle: (name: string) => `「${name}」をチャンネル一覧に表示し続けます`,
+	registeredDescription: "表示し続けるのをやめるときは `/cancel` を実行してください。",
+	alreadyKeepingTitle: "このスレッドはすでにチャンネル一覧に表示し続けています",
 
-	notKeepingTitle: "このスレッドは見守っていません",
-	notKeepingDescription: "見守りを始めるときは `/keep` を実行してください。",
-	cancelledTitle: (name: string) => `「${name}」の見守りをやめました`,
-	cancelledDescription: "このスレッドは、通常どおり自動でアーカイブされます。",
+	notKeepingTitle: "このスレッドは表示し続ける対象ではありません",
+	notKeepingDescription: "チャンネル一覧に表示し続けるときは `/keep` を実行してください。",
+	cancelledTitle: (name: string) => `「${name}」を表示し続けるのをやめました`,
+	cancelledDescription: "このスレッドは通常どおり自動でアーカイブされます。",
 
-	emptyListTitle: "見守り中のスレッドはありません",
-	listTitle: "見守り中のスレッド",
+	emptyListTitle: "表示し続けているスレッドはありません",
+	listTitle: "表示し続けているスレッド",
 
 	channelNotFoundTitle: "チャンネルを確認できませんでした",
 	channelNotFoundDescription: "Botがこのチャンネルを閲覧できるか、権限を確認してください。",
@@ -41,11 +40,10 @@ const ja = {
 
 	durationLockedTitle: "自動アーカイブまでの期間は変更できません",
 	durationLockedDescription:
-		"見守り中のスレッドのため、期間を1週間に戻しました。変えるときは、先に `/cancel` で見守りをやめてください。",
+		"チャンネル一覧に表示し続けているスレッドのため、期間を1週間に戻しました。変えるときは、先に `/cancel` を実行してください。",
 
-	archiveLockedTitle: "見守り中のスレッドはアーカイブできません",
-	archiveLockedDescription:
-		"アーカイブを解除しました。アーカイブするときは、先に `/cancel` で見守りをやめてください。"
+	archiveLockedTitle: "表示し続けているスレッドはアーカイブできません",
+	archiveLockedDescription: "アーカイブを解除しました。アーカイブするときは、先に `/cancel` を実行してください。"
 };
 
 // 権限の名前は、英語のDiscordの画面と同じ表記にそろえる

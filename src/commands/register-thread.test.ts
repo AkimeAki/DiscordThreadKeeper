@@ -171,7 +171,7 @@ describe("registerThreadCommand", () => {
 
 		expect(data.description).toBe("Keep this thread from being auto-archived");
 		expect(data.description_localizations).toEqual({
-			[Locale.Japanese]: "このスレッドが自動でアーカイブされないようにします"
+			[Locale.Japanese]: "このスレッドをチャンネル一覧に表示し続けます"
 		});
 	});
 });

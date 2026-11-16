@@ -19,7 +19,9 @@ describe("cancelThreadCommand", () => {
 		expect(await db.selectFrom("threads").selectAll().execute()).toEqual([]);
 		expect(interaction.reply).toHaveBeenCalledWith({
 			embeds: [
-				expect.objectContaining({ author: expect.objectContaining({ name: "「雑談」の見守りをやめました" }) })
+				expect.objectContaining({
+					author: expect.objectContaining({ name: "「雑談」を表示し続けるのをやめました" })
+				})
 			]
 		});
 	});

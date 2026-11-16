@@ -6,14 +6,16 @@ import { registerThread } from "#/tests/database.ts";
 import { createInteraction } from "#/tests/discord.ts";
 
 describe("registeredThreadListCommand", () => {
-	it("登録がなければ、見守り中のスレッドはないと本人にだけ返す", async () => {
+	it("登録がなければ、表示し続けているスレッドはないと本人にだけ返す", async () => {
 		const interaction = createInteraction({ channel: null, guild: { id: "guild" } });
 
 		await registeredThreadListCommand.execute(interaction);
 
 		expect(interaction.reply).toHaveBeenCalledWith({
 			embeds: [
-				expect.objectContaining({ author: expect.objectContaining({ name: "見守り中のスレッドはありません" }) })
+				expect.objectContaining({
+					author: expect.objectContaining({ name: "表示し続けているスレッドはありません" })
+				})
 			],
 			flags: MessageFlags.Ephemeral
 		});

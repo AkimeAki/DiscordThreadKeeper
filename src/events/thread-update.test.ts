@@ -17,7 +17,7 @@ describe("threadUpdate", () => {
 		expect(newThread.send).toHaveBeenCalledWith({
 			embeds: [
 				expect.objectContaining({
-					author: expect.objectContaining({ name: "見守り中のスレッドはアーカイブできません" })
+					author: expect.objectContaining({ name: "表示し続けているスレッドはアーカイブできません" })
 				})
 			],
 			flags: MessageFlags.SuppressNotifications
