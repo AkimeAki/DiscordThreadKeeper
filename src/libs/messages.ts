@@ -56,7 +56,7 @@ const en: typeof ja = {
 	helpTitle: "How to use ThreadKeeper",
 	helpUsage: "Run `/keep` in a thread you want to keep, and it will no longer be auto-archived.",
 	helpNote:
-		"These commands are available to members with the Manage Threads permission. Learn more at https://shikiiro.net/thread-keeper?lang=en",
+		"These commands are available to members with the Manage Threads permission. Learn more at https://shikiiro.net/en/thread-keeper",
 
 	notThreadTitle: "Run this command in a thread",
 	notThreadDescription: "This command can only be used in threads.",
